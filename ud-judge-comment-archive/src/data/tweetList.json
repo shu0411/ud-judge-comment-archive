@@ -1,5 +1,19 @@
 [
   {
+    "id": "unidol-2026-winter",
+    "label": "UNIDOL 2026-27 Winter",
+    "events": [
+      {
+        "id": "unidol-2026-winter-kanto1",
+        "label": "関東予選1日目",
+        "tweets": [
+          "2129900308784714229",
+          "2129900314652492185"
+        ]
+      }
+    ]
+  },
+  {
     "id": "unidol-2026-fresh",
     "label": "UNIDOL 2026 Fresh",
     "events": [
