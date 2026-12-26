@@ -63,12 +63,14 @@ describe('resolveTarget - 大会名からのID生成', () => {
     const result = resolveTarget(
       buildInput({
         operation: '新しい大会を作成して追加',
-        tournamentName: 'UNIDOL 2026-27 Winter',
+        // 実データ（tweetList.json）に大会が追加されてもテストが壊れないよう、
+        // 実データに無い年度を使う
+        tournamentName: 'UNIDOL 2099-00 Winter',
         eventName: '決勝戦',
       }),
       tournaments,
     )
-    expect(result.tournamentId).toBe('unidol-2026-winter')
+    expect(result.tournamentId).toBe('unidol-2099-winter')
     expect(result.isNewTournament).toBe(true)
   })
 
